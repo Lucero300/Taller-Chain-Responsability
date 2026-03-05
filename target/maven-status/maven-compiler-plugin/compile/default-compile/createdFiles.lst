@@ -1,0 +1,8 @@
+handler\IntermediateSupportHandler.class
+model\Priority.class
+model\SupportRequest.class
+handler\BasicSupportHandler.class
+handler\SupportHandler.class
+handler\CriticalSupportHandler.class
+handler\UrgentSupportHandler.class
+com\mycompany\tallercor\Main.class
